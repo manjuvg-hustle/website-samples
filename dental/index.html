@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dental clinic sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+:root{--deep:#0a4f57;--mint:#d8f0ea;--gum:#ee8f94;--enamel:#fffefb;--ink:#12353a}
+body{font:400 17px/1.6 'Albert Sans',sans-serif;color:var(--ink);background:var(--enamel)}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(29px,4.6vw,44px);margin-bottom:12px}
+section{padding:70px 0}
+.btn{display:inline-block;border:0;background:var(--deep);color:#fff;padding:14px 22px;border-radius:999px;font-weight:600}
+.btn.alt{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 2px var(--deep)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:var(--mint);padding:44px 0 56px}
+.hero h1{font-size:clamp(36px,6.6vw,68px)}
+.hero p{font-size:19px;max-width:42ch;margin:16px 0 24px}
+.mouth{background:var(--gum);border-radius:48% 48% 34% 34%/60% 60% 30% 30%;padding:26px 14px 20px;max-width:470px;margin:34px auto 0}
+.mouth button{all:unset;cursor:pointer}
+.tooth{fill:var(--enamel);stroke:#0a4f57;stroke-width:0;cursor:pointer;transition:fill .15s}
+.tooth:hover{fill:#d8f0ea}.tooth.on{fill:#ffd766}.tooth:focus-visible{outline:none;stroke-width:3}
+.tell{background:#fff;border-radius:16px;padding:18px 20px;max-width:470px;margin:16px auto 0;min-height:124px}
+.tell h3{font-size:20px;margin-bottom:4px}
+@media(min-width:900px){.hero .wrap{display:grid;grid-template-columns:1fr 470px;gap:60px;align-items:center}.mouth{margin-top:0}}
+table{width:100%;border-collapse:collapse;margin-top:18px}
+td{padding:15px 0;border-bottom:1px solid #bfdcd6;vertical-align:top}
+td:last-child{text-align:right;white-space:nowrap;font-weight:600;padding-left:16px}
+td small{display:block;font-size:15px;color:#48686c}
+.book{background:var(--deep);color:#fff}
+.book fieldset{border:0;padding:0;margin:22px 0}
+.book legend{font-weight:600;margin-bottom:10px}
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+.pick button{background:transparent;border:2px solid #6aa3a5;color:#fff;border-radius:12px;padding:10px 16px}
+.pick button[aria-pressed=true]{background:#ffd766;border-color:#ffd766;color:var(--ink);font-weight:700}
+.book .btn{background:#fff;color:var(--deep)}
+.book .btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+footer{padding:44px 0}
+@media(min-width:860px){.two{display:grid;grid-template-columns:1fr 1.4fr;gap:70px}}
+</style></head>
+<body data-sample="Banyan Dental Clinic">
+<header class="hero"><div class="wrap"><div><h1 data-name>Banyan Dental Clinic</h1><p>Gentle dental care on Uttarahalli Main Road. Know the price before treatment starts.</p><div class="row"><a class="btn" href="#book">Book a visit</a><button class="btn alt" data-demo="call">Call the clinic</button></div></div>
+<div><div class="mouth"><svg id="arch" viewBox="0 0 420 235" role="group" aria-label="Upper teeth. Choose a tooth to see how we can help."></svg></div><div class="tell" aria-live="polite"><h3 id="tt">Where is the trouble?</h3><p id="td">Tap a tooth to see what we check first.</p></div></div></div></header>
+<section><div class="wrap two"><div><h2>Treatments and prices</h2><p>These are starting prices. After the check-up you get the full cost in writing, and you decide.</p></div><table>
+<tr><td>Check-up<small>Includes a photo of any problem we find</small></td><td>₹300</td></tr><tr><td>Cleaning and polish<small>About 30 minutes</small></td><td>from ₹900</td></tr><tr><td>Tooth-coloured filling<small>One visit</small></td><td>from ₹1,200</td></tr><tr><td>Root canal<small>One to three visits</small></td><td>from ₹4,500</td></tr><tr><td>Braces and aligners<small>Monthly payments possible</small></td><td>from ₹30,000</td></tr></table></div></section>
+<section class="book" id="book"><div class="wrap"><h2>Book a visit</h2><p>Choose a day and time. We confirm on WhatsApp.</p>
+<fieldset><legend>Day</legend><div class="pick" id="days"></div></fieldset><fieldset><legend>Time</legend><div class="pick" id="slots"></div></fieldset>
+<div class="row"><button class="btn" id="send">Request this time</button><button class="btn alt" data-demo="map">Get directions</button></div></div></section>
+<footer><div class="wrap"><strong data-name></strong><p>Uttarahalli Main Road, Bengaluru 560061<br>Monday to Saturday, 10 am to 1 pm and 5 pm to 8:30 pm</p></div></footer>
+<script src="../common.js"></script><script>
+const kinds={front:["Front teeth","Chips, gaps and stains show here. We check the enamel first, then talk about polishing, bonding or aligners."],canine:["Canine","Sharp or sore near the gum? We look for wear from brushing and for gum trouble."],premolar:["Premolar","Food getting stuck often means a small cavity between teeth. A filling usually takes one visit."],molar:["Back tooth","Pain when chewing, or with hot and cold? We check for a deep cavity and take an X-ray if it is needed."]};
+const svg=document.getElementById('arch'),N=14;
+for(let i=0;i<N;i++){const a=Math.PI*(i+.5)/N,d=Math.abs(i-6.5),k=d<2?'front':d<3?'canine':d<5?'premolar':'molar',w={front:34,canine:31,premolar:36,molar:46}[k],h={front:44,canine:46,premolar:38,molar:44}[k];
+const x=210-172*Math.cos(a),y=212-178*Math.sin(a),r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+r.setAttribute('x',x-w/2);r.setAttribute('y',y-h/2);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('rx',k==='molar'?14:12);r.setAttribute('transform',`rotate(${a*180/Math.PI-90} ${x} ${y})`);
+r.setAttribute('class','tooth');r.setAttribute('tabindex',0);r.setAttribute('role','button');r.setAttribute('aria-label',kinds[k][0]);
+const go=()=>{svg.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));r.classList.add('on');tt.textContent=kinds[k][0];td.textContent=kinds[k][1]};
+r.onclick=go;r.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};svg.append(r)}
+const pick=(id,list)=>{const el=document.getElementById(id);list.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',i===0);b.onclick=()=>[...el.children].forEach(c=>c.setAttribute('aria-pressed',c===b));el.append(b)});return()=>el.querySelector('[aria-pressed=true]').textContent};
+const days=[];for(let i=1;days.length<4;i++){const d=new Date();d.setDate(d.getDate()+i);if(d.getDay())days.push(d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'}))}
+const D=pick('days',days),S=pick('slots',['10:30 am','12:00 pm','5:30 pm','7:00 pm']);
+document.getElementById('send').onclick=()=>demo('whatsapp',`Hi, I'd like a dental check-up on ${D()} at ${S()}.`);
+</script></body></html>

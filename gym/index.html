@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gym sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+:root{--floor:#d5d8d3;--rubber:#262b30;--red:#d6301f;--blue:#1f56b3;--yel:#f3c21b;--green:#2c8b4b}
+body{font:500 17px/1.55 Barlow,sans-serif;color:var(--rubber);background:var(--floor)}
+h1,h2{font-family:'Big Shoulders Display',sans-serif;font-weight:900;line-height:.92;text-wrap:balance}
+h2{font-size:clamp(44px,8vw,80px);margin-bottom:14px}
+section{padding:62px 0}
+.btn{border:0;background:var(--red);color:#fff;font-weight:700;padding:15px 24px;border-radius:3px;display:inline-block;text-decoration:none}
+.btn.alt{background:var(--rubber)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{padding:38px 0 46px}
+.hero h1{font-size:clamp(58px,15vw,168px)}
+.hero p{font-size:20px;max-width:36ch;margin:14px 0 22px}
+.lift{background:var(--yel)}
+.bar{margin:14px 0 24px;overflow:visible}
+.plate{transition:transform .35s cubic-bezier(.2,.9,.3,1),opacity .2s}
+.plate.off{opacity:0}.l.off{transform:translateX(-60px)}.r.off{transform:translateX(60px)}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:720px){.plans{grid-template-columns:repeat(4,1fr)}}
+.plans button{border:3px solid var(--rubber);background:none;padding:12px 14px;text-align:left;border-radius:3px;font-weight:700;line-height:1.3}
+.plans button span{display:block;font:900 34px/1 'Big Shoulders Display',sans-serif}
+.plans button[aria-pressed=true]{background:var(--rubber);color:#fff}
+.out{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:20px}
+.out p{max-width:44ch;min-height:3.1em}
+.tt{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;background:#fff}
+th,td{padding:12px 14px;text-align:left;border:2px solid var(--floor)}
+th{font-weight:700}thead th{background:var(--rubber);color:#fff}
+td.s{background:#cfe0f8}td.c{background:#ffe9c9}td.y{background:#d3ecd9}
+.dark{background:var(--rubber);color:#fff}
+.dark p{max-width:42ch;margin-bottom:22px}
+.dark .btn.alt{background:#fff;color:var(--rubber)}
+</style></head>
+<body data-sample="Bull Temple Barbell">
+<header class="hero"><div class="wrap"><h1 data-name>Bull Temple Barbell</h1><p>Strength, cardio and yoga in Uttarahalli. Open from 5 in the morning, with a trainer on the floor all day.</p><div class="row"><button class="btn" data-demo="whatsapp" data-message="Hi, I'd like to come for a free trial workout. Is tomorrow morning okay?">Book a free trial</button><a class="btn alt" href="#plans">See plans</a></div></div></header>
+<section class="lift" id="plans"><div class="wrap"><h2>Load up your plan</h2><p>The longer you join for, the less each month costs.</p>
+<svg class="bar" viewBox="0 0 1000 250" role="img" aria-label="Barbell that gains plates as the plan gets longer"><rect x="20" y="118" width="960" height="14" rx="7" fill="#7d858c"/><rect x="292" y="108" width="14" height="34" fill="#262b30"/><rect x="694" y="108" width="14" height="34" fill="#262b30"/><g id="plates"></g></svg>
+<div class="plans" id="pl"></div><div class="out"><p id="msg" aria-live="polite"></p><button class="btn" id="join">Join on this plan</button></div></div></section>
+<section><div class="wrap"><h2>Classes this week</h2><div class="tt"><table><thead><tr><th>Time</th><th>Mon and Thu</th><th>Tue and Fri</th><th>Wed and Sat</th></tr></thead><tbody><tr><th>6:00 am</th><td class="s">Strength basics</td><td class="y">Yoga</td><td class="s">Strength basics</td></tr><tr><th>10:30 am</th><td class="y">Yoga, women only</td><td class="c">Zumba, women only</td><td class="y">Yoga, women only</td></tr><tr><th>6:30 pm</th><td class="c">HIIT</td><td class="s">Barbell club</td><td class="c">Zumba</td></tr></tbody></table></div></div></section>
+<section class="dark"><div class="wrap"><h2>Try one workout free</h2><p>Wear shoes you can move in and bring water. Uttarahalli Main Road, Bengaluru 560061. Monday to Saturday, 5 am to 10 pm. Sunday, 7 am to noon.</p><div class="row"><button class="btn" data-demo="whatsapp" data-message="Hi, I'd like to come for a free trial workout. Is tomorrow morning okay?">Book a free trial</button><button class="btn alt" data-demo="map">Get directions</button></div></div></section>
+<script src="../common.js"></script><script>
+const P=[["1 month",1500,1],["3 months",3900,3],["6 months",6600,6],["12 months",10800,12]],C=[["#2c8b4b",130],["#f8f8f4",165],["#1f56b3",200],["#d6301f",236]];
+const g=document.getElementById('plates'),L=document.getElementById('pl');
+// heaviest plate sits closest to the collar, so draw order depends on the plan
+function plates(n){g.innerHTML='';for(let k=0;k<4;k++){const[c,h]=C[3-k];for(const s of['l','r']){const x=s==='l'?262-k*36:708+k*36,r=document.createElementNS('http://www.w3.org/2000/svg','rect');Object.entries({x,y:125-h/2,width:30,height:h,rx:7,fill:c,class:`plate ${s} ${k<n?'':'off'}`}).forEach(a=>r.setAttribute(...a));g.append(r)}}}
+plates(0);
+let cur=1;const inr=n=>'₹'+n.toLocaleString('en-IN');
+P.forEach(([t,p],i)=>{const b=document.createElement('button');b.innerHTML=`${t}<span>${inr(p)}</span>`;b.onclick=()=>pick(i);L.append(b)});
+function pick(i){cur=i;const[t,p,m]=P[i],save=1500*m-p;[...L.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));[...g.children].forEach((r,k)=>r.classList.toggle('off',Math.floor(k/2)>i));document.getElementById('msg').textContent=`${inr(p/m)} a month.`+(save?` You save ${inr(save)} compared with paying monthly.`:' Pay month by month and stop when you like.')}
+requestAnimationFrame(()=>requestAnimationFrame(()=>pick(1)));
+document.getElementById('join').onclick=()=>demo('whatsapp',`Hi, I'd like to join on the ${P[cur][0]} plan (${inr(P[cur][1])}).`);
+</script></body></html>

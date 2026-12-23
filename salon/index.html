@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Salon sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Mukta:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+:root{--plum:#4a1236;--rose:#f3b6c1;--leaf:#dfe8c6;--mari:#f4a317;--white:#fff}
+body{font:400 18px/1.55 Mukta,sans-serif;color:var(--plum);background:var(--leaf);padding-bottom:84px}
+h1,h2{font-family:'Yeseva One',serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,5.6vw,54px)}
+.btn{display:inline-block;border:0;background:var(--plum);color:#fff;font-weight:700;padding:13px 24px;border-radius:4px 22px}
+.btn.alt{background:none;box-shadow:inset 0 0 0 2px var(--plum);color:var(--plum)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:var(--rose);overflow:hidden}
+.hero .wrap{display:grid;gap:10px;padding-top:42px}
+.hero h1{font-size:clamp(42px,8vw,86px)}
+.hero p{max-width:34ch;font-size:20px;margin:14px 0 22px}
+.mirror{width:min(340px,82%);margin:18px auto 0}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.2fr 1fr;align-items:end}.hero .txt{padding-bottom:70px;align-self:center}.mirror{width:100%;max-width:400px}}
+.menu{padding:64px 0}
+.menu>.wrap>p{margin:10px 0 28px;max-width:44ch}
+.group{margin-top:34px}
+.group h3{font-size:22px;font-weight:700;margin-bottom:6px}
+.groups{display:grid;gap:0 60px}
+@media(min-width:820px){.groups{grid-template-columns:1fr 1fr}}
+.item{display:grid;grid-template-columns:28px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #b9c795;cursor:pointer}
+.item input{appearance:none;width:26px;height:26px;border:2px solid var(--plum);border-radius:50%;display:grid;place-items:center;margin:0}
+.item input:checked{background:var(--mari)}
+.item input:checked::after{content:"";width:6px;height:12px;border:solid var(--plum);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.item small{display:block;font-size:15px;opacity:.8}
+.item b{font-weight:700}
+.bride{background:var(--plum);color:#fff;padding:64px 0}
+.bride p{max-width:48ch;margin:14px 0 24px}
+.bride .btn{background:var(--mari);color:var(--plum)}
+.where{padding:56px 0}
+.where p{margin:10px 0 20px}
+.bar{position:fixed;inset:auto 0 0;background:#fff;padding:12px 0;box-shadow:0 -2px 0 var(--plum);z-index:5}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.bar strong{display:block;font-size:20px;line-height:1.2}
+.bar span{font-size:15px}
+</style></head>
+<body data-sample="Sampige Salon">
+<header class="hero"><div class="wrap"><div class="txt"><h1 data-name>Sampige Salon</h1><p>Hair, skin and bridal make-up for women and men in Uttarahalli.</p><div class="row"><a class="btn" href="#menu">Choose services</a><button class="btn alt" data-demo="call">Call us</button></div></div>
+<svg class="mirror" viewBox="0 0 400 430" role="img" aria-label="Drawing of a woman with a jasmine-wrapped bun seen in an arched mirror"><path d="M30 430V200a170 170 0 0 1 340 0v230Z" fill="#f4a317"/><path d="M50 430V202a150 150 0 0 1 300 0v228Z" fill="#dfe8c6"/><path d="M92 430c4-70 50-92 88-100v-50h52v50c40 8 84 30 88 100Z" fill="#b8693f"/><path d="M76 430c8-54 50-76 84-84 18 34 74 34 92 0 34 8 76 30 84 84Z" fill="#4a1236"/><ellipse cx="206" cy="226" rx="62" ry="78" fill="#b8693f"/><path d="M140 232c-14-84 26-118 70-116 46 2 72 40 60 112-8-40-28-62-60-72-26 18-56 30-70 76Z" fill="#24081a"/><circle cx="136" cy="138" r="48" fill="#24081a"/><g fill="#fff"><circle cx="96" cy="164" r="11"/><circle cx="110" cy="180" r="11"/><circle cx="130" cy="189" r="11"/><circle cx="151" cy="187" r="11"/><circle cx="169" cy="176" r="11"/><circle cx="90" cy="144" r="11"/></g><path d="M170 226q12-9 24 0M222 226q12-9 24 0" stroke="#24081a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M192 268q16 12 32 0" stroke="#8c1d3b" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="208" cy="194" r="5" fill="#8c1d3b"/><path d="M146 262v20" stroke="#f4a317" stroke-width="5"/><circle cx="146" cy="288" r="8" fill="#f4a317"/><path d="M172 330q34 32 70 0" stroke="#f4a317" stroke-width="6" fill="none"/></svg></div></header>
+<main class="menu" id="menu"><div class="wrap"><h2>Pick what you need</h2><p>Tick your services and see the total and the time before you book.</p><div class="groups" id="groups"></div></div></main>
+<section class="bride"><div class="wrap"><h2>Getting married?</h2><p>Start with a trial at the salon. Bring a photo of your saree and jewellery, and we plan the make-up, hair and flowers around them. We also come to your home or the hall.</p><button class="btn" data-demo="whatsapp" data-message="Hi, I'm getting married and would like to book a bridal make-up trial.">Ask about bridal work</button></div></section>
+<section class="where"><div class="wrap"><h2>Visit us</h2><p>Uttarahalli Main Road, Bengaluru 560061<br>Every day, 9 am to 8:30 pm</p><button class="btn alt" data-demo="map">Get directions</button></div></section>
+<div class="bar"><div class="wrap"><div aria-live="polite"><strong id="sum"></strong><span id="time"></span></div><button class="btn" id="book">Book</button></div></div>
+<script src="../common.js"></script><script>
+const M={"Hair":[["Haircut, women",450,45],["Haircut, men",200,30],["Wash and blow-dry",400,40],["Root touch-up",900,75]],"Skin":[["Clean-up",600,40],["Fruit facial",1100,60],["Eyebrow threading",50,10]],"Hands and feet":[["Manicure",450,40],["Pedicure",600,50]],"Occasions":[["Party make-up",2500,75],["Saree draping",500,20],["Mehendi, both hands",800,60]]};
+const G=document.getElementById('groups');
+for(const g in M){const s=document.createElement('div');s.className='group';s.innerHTML=`<h3>${g}</h3>`+M[g].map(([n,p,t])=>`<label class="item"><input type="checkbox" data-n="${n}" data-p="${p}" data-t="${t}"><span>${n}<small>${t} minutes</small></span><b>₹${p.toLocaleString('en-IN')}</b></label>`).join('');G.append(s)}
+G.querySelector('input').checked=true;
+const chosen=()=>[...G.querySelectorAll(':checked')];
+function sum(){const c=chosen(),p=c.reduce((a,e)=>a+ +e.dataset.p,0),t=c.reduce((a,e)=>a+ +e.dataset.t,0),h=Math.floor(t/60),m=t%60;document.getElementById('sum').textContent=c.length?'₹'+p.toLocaleString('en-IN'):'Nothing chosen yet';document.getElementById('time').textContent=c.length?`${c.length} service${c.length>1?'s':''}, about ${h?h+' hr ':''}${m?m+' min':''}`:'Tick a service above'}
+G.onchange=sum;sum();
+document.getElementById('book').onclick=()=>{const c=chosen();c.length?demo('whatsapp',"Hi, I'd like to book: "+c.map(e=>e.dataset.n).join(', ')+'. When are you free?'):document.getElementById('menu').scrollIntoView()};
+</script></body></html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Preschool sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+:root{--sky:#bfe4f7;--ink:#1d2b64;--red:#e2452f;--sun:#ffc93c;--leaf:#2b8a57;--white:#fff}
+body{font:500 18px/1.5 'Baloo 2',sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3{line-height:1.08;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(32px,6vw,52px);margin-bottom:14px}
+section{padding:68px 0}
+.btn{display:inline-block;border:0;border-radius:14px;padding:13px 22px;font-weight:700;background:var(--red);color:#fff;box-shadow:0 5px 0 #a52c1b;transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #a52c1b}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:0 5px 0 #8fc3dd}
+.hero{background:var(--sky);padding:40px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(42px,9.5vw,92px);max-width:13ch}
+.hero p{font-size:clamp(19px,2.6vw,24px);max-width:38ch;margin:16px 0 24px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.scene{margin-top:22px;width:100%;min-width:620px;transform:translateX(max(-120px,calc((100vw - 620px)/3)))}
+@media(min-width:620px){.scene{transform:none}}
+.day{background:var(--sun)}
+.times{display:flex;gap:8px;overflow-x:auto;padding:6px 4px 14px;margin:14px -4px 8px}
+.times button{flex:0 0 auto;border:3px solid var(--ink);background:transparent;border-radius:12px;padding:8px 14px;font-weight:700}
+.times button[aria-pressed=true]{background:var(--ink);color:#fff}
+.now{display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:center;min-height:150px}
+.now h3{font-size:30px;margin-bottom:6px}
+.clock .hand{transform-origin:50px 50px;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.age{display:grid;grid-template-columns:1fr;gap:0}
+.age li{list-style:none;display:grid;grid-template-columns:88px 1fr;gap:18px;padding:18px 0;align-items:center;border-top:3px dashed #c9d3ea}
+.age li:first-child{border:0}
+.age b{font-size:24px;display:block;line-height:1.1}
+.shape{width:78px;height:78px;display:grid;place-items:center;font-weight:800;font-size:25px;color:#fff}
+.age ul{padding:0}
+.visit{background:var(--leaf);color:#fff}
+.visit .btn{background:var(--sun);color:var(--ink);box-shadow:0 5px 0 #b98a13}
+.visit .btn.alt{background:#fff;box-shadow:0 5px 0 #1b5c39}
+.visit p{max-width:46ch;margin-bottom:22px}
+@media(min-width:860px){.cols{display:grid;grid-template-columns:1fr 1.25fr;gap:70px}}
+</style></head>
+<body data-sample="Little Mango Preschool">
+<header class="hero"><div class="wrap">
+<h1 data-name>Little Mango Preschool</h1>
+<p>Play, stories and first friends for children aged 2 to 5, close to home in Uttarahalli.</p>
+<div class="row"><button class="btn" data-demo="whatsapp" data-message="Hi, I'd like to visit the school with my child. Which day suits you?">Plan a visit</button><button class="btn alt" data-demo="call">Call the school</button></div></div>
+<svg class="scene" viewBox="0 0 1000 300" role="img" aria-label="Drawing of a school made from toy blocks, with a tree and a kite">
+<circle cx="860" cy="70" r="42" fill="#ffc93c"/>
+<path d="M0 250Q250 190 500 240T1000 225V300H0Z" fill="#2b8a57"/>
+<g><rect x="330" y="140" width="110" height="110" fill="#e2452f"/><rect x="440" y="140" width="130" height="110" fill="#fff"/><rect x="570" y="140" width="110" height="110" fill="#1d2b64"/><path d="M430 140L505 62L580 140Z" fill="#ffc93c"/><path d="M475 250V198a30 30 0 0 1 60 0v52Z" fill="#e2452f"/><circle cx="525" cy="222" r="4" fill="#fff"/><circle cx="505" cy="112" r="13" fill="#fff"/><rect x="358" y="168" width="54" height="44" rx="5" fill="#bfe4f7"/><rect x="598" y="168" width="54" height="44" rx="5" fill="#bfe4f7"/><path d="M385 168v44M358 190h54M625 168v44M598 190h54" stroke="#fff" stroke-width="5"/><path d="M355 140a30 30 0 0 1 60 0Z" fill="#1d2b64"/><rect x="600" y="100" width="50" height="40" fill="#2b8a57"/></g>
+<g><rect x="222" y="178" width="16" height="70" fill="#8a5a2b"/><circle cx="230" cy="145" r="50" fill="#2b8a57"/><circle cx="210" cy="138" r="8" fill="#ffc93c"/><circle cx="246" cy="122" r="8" fill="#ffc93c"/><circle cx="250" cy="160" r="8" fill="#ffc93c"/></g>
+<path d="M738 40l34 38-26 44-34-38Z" fill="#e2452f"/><path d="M746 122q-26 40 10 62t-8 52" stroke="#1d2b64" stroke-width="3" fill="none"/>
+<g fill="#1d2b64"><circle cx="748" cy="206" r="13" fill="#8a5a2b"/><path d="M732 252l6-34h20l6 34Z" fill="#ffc93c"/><circle cx="790" cy="214" r="12" fill="#8a5a2b"/><path d="M776 254l5-30h18l5 30Z" fill="#fff"/></g>
+</svg></header>
+<section class="day"><div class="wrap"><h2>What your child does all morning</h2><p>Tap a time.</p>
+<div class="times" id="times"></div>
+<div class="now" aria-live="polite"><svg class="clock" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45" fill="#fff" stroke="#1d2b64" stroke-width="6"/><path d="M50 12v7M88 50h-7M50 88v-7M12 50h7" stroke="#1d2b64" stroke-width="5" stroke-linecap="round"/><path class="hand" id="h" d="M50 50V29" stroke="#e2452f" stroke-width="8" stroke-linecap="round"/><path class="hand" id="m" d="M50 50V20" stroke="#1d2b64" stroke-width="5" stroke-linecap="round"/></svg><div><h3 id="t"></h3><p id="d"></p></div></div></div></section>
+<section><div class="wrap cols"><div><h2>Find the right class</h2><p>Classes go by age on 1 June. If your child is between two groups, come and see both.</p></div>
+<div class="age"><ul>
+<li><span class="shape" style="background:#e2452f;border-radius:50%">2+</span><span><b>Playgroup</b>Two hours of songs, sand and water</span></li>
+<li><span class="shape" style="background:#1d2b64;border-radius:12px">3+</span><span><b>Nursery</b>Sounds, colours and taking turns</span></li>
+<li><span class="shape" style="background:#2b8a57;border-radius:50% 50% 12px 12px">4+</span><span><b>LKG</b>Letters, counting and Kannada rhymes</span></li>
+<li><span class="shape" style="background:#b97d00;border-radius:12px 40px 12px 40px">5+</span><span><b>UKG</b>Reading, writing and getting ready for Class 1</span></li></ul></div></div></section>
+<section class="visit"><div class="wrap"><h2>Come and see a class</h2><p>Visit on a school day between 9:30 and 11:30. Bring your child, they can join in. Uttarahalli Main Road, Bengaluru 560061.</p><div class="row"><button class="btn" data-demo="whatsapp" data-message="Hi, I'd like to visit the school with my child. Which day suits you?">Plan a visit</button><button class="btn alt" data-demo="map">Get directions</button></div></div></section>
+<script src="../common.js"></script><script>
+const day=[["9:00","Hello circle","Shoes off, bags away, and a good morning song in Kannada and English."],["9:30","Free play","Blocks, puzzles and pretend kitchen. Children choose, teachers join in."],["10:15","Snack","Everyone washes hands and eats together. Send a small dabba from home."],["10:45","Outside","Sandpit, slide and balls in the shaded yard."],["11:30","Story and craft","One story, then something to cut, stick or paint and take home."],["12:15","Home time","A teacher hands each child to the person you have named."]];
+const T=document.getElementById('times'),g=i=>document.getElementById(i);
+day.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x[0];b.onclick=()=>show(i);T.append(b)});
+function show(i){const[a,b,c]=day[i],[h,m]=a.split(':').map(Number);[...T.children].forEach((e,k)=>e.setAttribute('aria-pressed',k===i));g('t').textContent=b;g('d').textContent=c;g('h').style.transform=`rotate(${h*30+m/2}deg)`;g('m').style.transform=`rotate(${h*360+m*6}deg)`}
+show(1);
+</script></body></html>

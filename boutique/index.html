@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Boutique sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../common.css">
+<style>
+:root{--kum:#8f1038;--pea:#04616e;--zari:#d9a441;--lilac:#ece3f3;--ink:#2d1230}
+body{font:400 17px/1.6 Hind,sans-serif;color:var(--ink);background:var(--lilac)}
+h1,h2{font-family:'Rozha One',serif;font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(34px,5.4vw,56px);margin-bottom:12px}
+.btn{border:0;background:var(--kum);color:#fff;padding:14px 24px;font-weight:600;border-radius:2px;display:inline-block}
+.btn.alt{background:none;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.zari{height:26px;background:var(--zari);--t:conic-gradient(from 135deg at 50% 0,var(--kum) 90deg,#0000 0);background:conic-gradient(from 135deg at 50% 0,var(--kum) 90deg,#0000 0) 0 0/26px 26px,var(--zari)}
+.studio{padding:36px 0 56px}
+.studio h1{font-size:clamp(40px,7.4vw,78px)}
+.studio .lead{font-size:20px;max-width:38ch;margin:12px 0 0}
+.bench{display:grid;gap:22px;margin-top:22px}
+.cloth{background:#fff;padding:14px}
+.cloth svg{width:min(430px,100%);margin:auto}
+#body,#sl path{transition:fill .25s}
+fieldset{border:0;padding:0;margin:0 0 20px}
+legend{font-weight:600;margin-bottom:8px;padding:0}
+.opt{display:flex;flex-wrap:wrap;gap:10px}
+.opt button{border:2px solid var(--ink);background:none;padding:9px 15px;border-radius:2px;font-weight:500}
+.opt button[aria-pressed=true]{background:var(--ink);color:#fff}
+.sw button{width:48px;height:48px;padding:0;border:4px solid var(--lilac);outline:2px solid transparent;border-radius:50%}
+.sw button[aria-pressed=true]{outline-color:var(--ink);background-clip:border-box}
+.pick{font-weight:600;font-size:19px;margin:4px 0 16px;min-height:3.2em}
+@media(min-width:880px){.bench{grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}}
+.how{background:var(--pea);color:#fff;padding:64px 0}
+.how ol{padding:0;list-style:none;display:grid;gap:26px;margin-top:24px;counter-reset:s}
+.how li{counter-increment:s;padding-left:58px;position:relative;max-width:36ch}
+.how li::before{content:counter(s);position:absolute;left:0;top:-6px;font:400 46px/1 'Rozha One',serif;color:var(--zari)}
+.how b{display:block;font-size:20px}
+@media(min-width:800px){.how ol{grid-template-columns:repeat(3,1fr)}}
+.end{padding:64px 0}
+.end table{width:100%;max-width:640px;border-collapse:collapse;margin:14px 0 30px}
+.end td{padding:12px 0;border-bottom:1px solid #c3b0cf}.end td:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.end p{margin-bottom:18px}
+</style></head>
+<body data-sample="Navilu Boutique">
+<main class="studio"><div class="wrap"><h1 data-name>Navilu Boutique</h1><p class="lead">Blouses, lehengas and kids' wear stitched to your measure in Uttarahalli. Design your blouse here, then send it to us.</p>
+<div class="bench"><div class="cloth"><svg viewBox="0 30 400 240" role="img" aria-label="Preview of your blouse"><g id="sl"></g><path id="body"/><path id="trim" fill="none" stroke="#d9a441" stroke-width="7" stroke-linejoin="round"/><path d="M123 241h154" stroke="#d9a441" stroke-width="12"/><path id="cuff" stroke="#d9a441" stroke-width="9"/><path d="M200 156v80" stroke="#0003" stroke-width="2"/><g fill="#d9a441"><circle cx="200" cy="172" r="4"/><circle cx="200" cy="194" r="4"/><circle cx="200" cy="216" r="4"/></g></svg></div>
+<div><fieldset><legend>Neck</legend><div class="opt" id="neck"></div></fieldset><fieldset><legend>Sleeves</legend><div class="opt" id="sleeve"></div></fieldset><fieldset><legend>Colour</legend><div class="opt sw" id="col"></div></fieldset><p class="pick" id="say" aria-live="polite"></p><div class="row"><button class="btn" id="send">Send this design</button><button class="btn alt" data-demo="call">Call the shop</button></div></div></div></div></main>
+<div class="zari"></div>
+<section class="how"><div class="wrap"><h2>From cloth to blouse in a week</h2><ol><li><b>Bring your saree</b>We match thread, lining and border to the cloth.</li><li><b>Get measured</b>It takes ten minutes, or leave us a blouse that fits well.</li><li><b>Try it on</b>We adjust the fit at the shop, at no extra cost.</li></ol></div></section>
+<div class="zari"></div>
+<section class="end"><div class="wrap"><h2>Stitching prices</h2><table><tr><td>Plain blouse</td><td>from ₹450</td></tr><tr><td>Lined blouse with piping</td><td>from ₹850</td></tr><tr><td>Maggam work blouse</td><td>from ₹2,500</td></tr><tr><td>Lehenga</td><td>from ₹3,500</td></tr><tr><td>Girls' pavadai set</td><td>from ₹1,200</td></tr></table><p>Uttarahalli Main Road, Bengaluru 560061<br>Monday to Saturday, 10 am to 8:30 pm</p><button class="btn alt" data-demo="map">Get directions</button></div></section>
+<script src="../common.js"></script><script>
+const N={Round:"Q200 128 246 52",V:"L200 142 246 52",Square:"L160 118 240 118 246 52",Boat:"Q200 76 246 52"};
+const S={Short:["M126 58L62 128 104 158 126 128Z","M274 58L338 128 296 158 274 128Z","M62 128L104 158M338 128L296 158"],Elbow:["M126 58L40 186 82 210 126 134Z","M274 58L360 186 318 210 274 134Z","M40 186L82 210M360 186L318 210"],Puff:["M126 58C70 40 32 98 62 146L104 158 126 128Z","M274 58C330 40 368 98 338 146L296 158 274 128Z","M62 146L104 158M338 146L296 158"],Sleeveless:["","",""]};
+const C={"Kumkum red":"#a3123a","Peacock blue":"#04616e","Turmeric":"#dc9a12","Leaf green":"#3f7a35","Jamun":"#5a2170"};
+const st={neck:'Round',sleeve:'Elbow',col:'Kumkum red'},$=i=>document.getElementById(i);
+function draw(){const c=C[st.col],[a,b,k]=S[st.sleeve],neck=st.sleeve==='Sleeveless';
+$('body').setAttribute('d',`M126 58L154 52${N[st.neck]}L274 58${neck?"Q256 112 282 146":"L282 146"}L276 246H124L118 146${neck?"Q144 112 126 58":""}Z`);$('body').setAttribute('fill',c);
+$('trim').setAttribute('d','M154 52'+N[st.neck]);$('cuff').setAttribute('d',k||'M0 0');$('cuff').style.display=neck?'none':'';
+$('sl').innerHTML=[a,b].map(d=>d?`<path d="${d}" fill="${c}" style="filter:brightness(.86)"/>`:'').join('');
+$('say').textContent=`${st.col} blouse, ${st.neck==='V'?'V':st.neck.toLowerCase()} neck, ${st.sleeve==='Sleeveless'?'sleeveless':st.sleeve.toLowerCase()+' sleeves'}`;
+for(const id in st)[...$(id).children].forEach(e=>e.setAttribute('aria-pressed',e.dataset.v===st[id]))}
+const make=(id,o,sw)=>Object.keys(o).forEach(v=>{const e=document.createElement('button');e.dataset.v=v;if(sw){e.style.backgroundColor=o[v];e.setAttribute('aria-label',v)}else e.textContent=v;e.onclick=()=>{st[id]=v;draw()};$(id).append(e)});
+make('neck',N);make('sleeve',S);make('col',C,1);draw();
+$('send').onclick=()=>demo('whatsapp','Hi, I would like this stitched: '+$('say').textContent+'. What would it cost?');
+</script></body></html>
